@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. Releases and changelog entries are managed by [Release Please](https://github.com/googleapis/release-please) from Conventional Commits.
 
+## [1.15.7](https://github.com/beauraines/rtm-api/compare/v1.15.6...v1.15.7) (2026-12-19)
+
+
+### Bug Fixes
+
+* remove deprecated glob@10 dependency ([#118](https://github.com/beauraines/rtm-api/issues/118)) ([5b1ce44](https://github.com/beauraines/rtm-api/commit/5b1ce4486209c0099ff54c3e5712c4f7a5bdb29d))
+* replace deprecated release tooling ([#117](https://github.com/beauraines/rtm-api/issues/117)) ([e5ab716](https://github.com/beauraines/rtm-api/commit/e5ab7166143eb7768b705cd84cf2214a49df0e23))
+
 ### [1.15.6](https://github.com/beauraines/rtm-api/compare/v1.15.5...v1.15.6) (2026-10-17)
 
 
