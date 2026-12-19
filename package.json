@@ -23,9 +23,7 @@
     "docs": "jsdoc -c jsdoc.json --readme README.md --template node_modules/@dwaring87/docdash",
     "test": "jest",
     "lint": "eslint src",
-    "lint:fix": "eslint src --fix",
-    "release": "standard-version",
-    "should-release": "should-release"
+    "lint:fix": "eslint src --fix"
   },
   "devDependencies": {
     "@dwaring87/docdash": "^0.4.1",
@@ -48,8 +46,6 @@
   "dependencies": {
     "debug": "^4.3.4",
     "node-fetch": "^2.6.7",
-    "should-release": "^1.2.0",
-    "standard-version": "^9.5.0"
   },
   "overrides": {
     "test-exclude": "8.0.0"
