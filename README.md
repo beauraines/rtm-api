@@ -4,6 +4,8 @@ Remember The Milk API Interface
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 ===============================
 
+> **Maintenance notice:** `rtm-api` is no longer actively maintained. [Read the project status announcement](https://github.com/beauraines/rtm-api/issues/121).
+
 **node module:** [rtm-api](https://www.npmjs.com/package/@beauraines/rtm-api)  
 **GitHub repo:** [beauraines/rtm-api](https://github.com/beauraines/rtm-api)
 
@@ -14,7 +16,7 @@ This Node module provides a wrapper around the Remember the Milk API.
 You will need your own RTM API Key and Secret, available from the Remember the 
 Milk [website](https://www.rememberthemilk.com/services/api/keys.rtm).
 
-This is a fork of [dwaring87/rtm-api](https://github.com/dwaring87/rtm-api) so that I can maintain, modernize and add features. Your contributions are welcome!
+This is a fork of [dwaring87/rtm-api](https://github.com/dwaring87/rtm-api).
 
 
 ## Main Features
@@ -321,4 +323,4 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
 
 <!-- ALL-CONTRIBUTORS-LIST:END -->
 
-This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
+This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification.
