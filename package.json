@@ -7,6 +7,9 @@
     "Beau Raines <beau.raines@gmail.com>"
   ],
   "license": "MIT",
+  "engines": {
+    "node": "^20 || ^22 || >=24"
+  },
   "keywords": [
     "rtm",
     "api",
@@ -47,5 +50,8 @@
     "node-fetch": "^2.6.7",
     "should-release": "^1.2.0",
     "standard-version": "^9.5.0"
+  },
+  "overrides": {
+    "test-exclude": "8.0.0"
   }
 }
