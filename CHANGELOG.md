@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
+All notable changes to this project will be documented in this file. Releases and changelog entries are managed by [Release Please](https://github.com/googleapis/release-please) from Conventional Commits.
 
 ### [1.15.6](https://github.com/beauraines/rtm-api/compare/v1.15.5...v1.15.6) (2026-10-17)
 
