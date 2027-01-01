@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. Releases and changelog entries are managed by [Release Please](https://github.com/googleapis/release-please) from Conventional Commits.
 
+## [1.15.8](https://github.com/beauraines/rtm-api/compare/v1.15.7...v1.15.8) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** bump js-yaml from 4.3.2 to 4.3.3 ([#125](https://github.com/beauraines/rtm-api/issues/125)) ([2dcde3c](https://github.com/beauraines/rtm-api/commit/2dcde3c556608d95371e20fa831da768e426b40d))
+
 ## [1.15.7](https://github.com/beauraines/rtm-api/compare/v1.15.6...v1.15.7) (2026-12-19)
 
 
